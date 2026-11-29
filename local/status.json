@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T16:05:22.619010+00:00",
+ "at": "2026-11-29T17:07:27.125068+00:00",
  "states": {
   "TN": {
    "alerts": 7,
@@ -9,7 +9,7 @@
      "name": "Tennessee Emergency Management Agency",
      "site": "https://www.tn.gov/tema.html",
      "feed": null,
-     "how": "site didn't answer (URLError: <urlopen error [Errno 104] Connection reset by peer>)",
+     "how": "site didn't answer (HTTPError: HTTP Error 403: Forbidden)",
      "posts": 0,
      "error": ""
     },
@@ -1108,7 +1108,7 @@
    ]
   },
   "NC": {
-   "alerts": 8,
+   "alerts": 7,
    "alerts_error": "",
    "sites": [
     {
