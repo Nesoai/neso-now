@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T17:05:26.041741+00:00",
+ "at": "2026-11-30T18:07:22.654021+00:00",
  "states": {
   "TN": {
    "alerts": 0,
@@ -9,7 +9,7 @@
      "name": "Tennessee Emergency Management Agency",
      "site": "https://www.tn.gov/tema.html",
      "feed": null,
-     "how": "site didn't answer (HTTPError: HTTP Error 403: Forbidden)",
+     "how": "site didn't answer (URLError: <urlopen error [Errno 104] Connection reset by peer>)",
      "posts": 0,
      "error": ""
     },
@@ -628,8 +628,8 @@
     {
      "name": "Augusta",
      "site": "https://www.augustaga.gov/",
-     "feed": "https://www.augustaga.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
-     "how": "the usual address",
+     "feed": null,
+     "how": "site didn't answer (HTTPError: HTTP Error 403: Forbidden)",
      "posts": 8,
      "error": "https://www.augustaga.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml: HTTPError: HTTP Error 403: Forbidden"
     },
@@ -722,8 +722,8 @@
     {
      "name": "Baton Rouge (City-Parish)",
      "site": "https://www.brla.gov/",
-     "feed": "https://www.brla.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
-     "how": "the usual address",
+     "feed": null,
+     "how": "site didn't answer (HTTPError: HTTP Error 403: Forbidden)",
      "posts": 18,
      "error": "https://www.brla.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml: HTTPError: HTTP Error 403: Forbidden"
     },
@@ -746,8 +746,8 @@
     {
      "name": "Lake Charles",
      "site": "https://www.cityoflakecharles.com/",
-     "feed": "https://www.cityoflakecharles.com/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
-     "how": "the usual address",
+     "feed": null,
+     "how": "site didn't answer (HTTPError: HTTP Error 403: Forbidden)",
      "posts": 4,
      "error": "https://www.cityoflakecharles.com/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml: HTTPError: HTTP Error 403: Forbidden"
     },
@@ -778,8 +778,8 @@
     {
      "name": "Jefferson Parish",
      "site": "https://www.jeffparish.gov/",
-     "feed": "https://www.jeffparish.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
-     "how": "the usual address",
+     "feed": null,
+     "how": "site didn't answer (HTTPError: HTTP Error 403: Forbidden)",
      "posts": 4,
      "error": "https://www.jeffparish.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml: HTTPError: HTTP Error 403: Forbidden"
     },
@@ -824,8 +824,8 @@
     {
      "name": "Springfield",
      "site": "https://www.springfieldmo.gov/",
-     "feed": "https://www.springfieldmo.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
-     "how": "the usual address",
+     "feed": null,
+     "how": "site didn't answer (HTTPError: HTTP Error 403: Forbidden)",
      "posts": 20,
      "error": "https://www.springfieldmo.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml: HTTPError: HTTP Error 403: Forbidden"
     },
@@ -974,8 +974,8 @@
     {
      "name": "Lubbock",
      "site": "https://ci.lubbock.tx.us/",
-     "feed": "https://ci.lubbock.tx.us/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
-     "how": "the usual address",
+     "feed": null,
+     "how": "site didn't answer (HTTPError: HTTP Error 403: Forbidden)",
      "posts": 1,
      "error": "https://ci.lubbock.tx.us/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml: HTTPError: HTTP Error 403: Forbidden"
     },
@@ -1036,7 +1036,7 @@
     {
      "name": "Tampa",
      "site": "https://www.tampa.gov/",
-     "feed": "https://www.tampa.gov/news/feed/",
+     "feed": "https://www.tampa.gov/rss.xml",
      "how": "the usual address",
      "posts": 20,
      "error": ""
@@ -1114,7 +1114,7 @@
     {
      "name": "North Carolina Emergency Management",
      "site": "https://www.ncdps.gov/our-organization/emergency-management",
-     "feed": "https://www.ncdps.gov/news/feed/",
+     "feed": "https://www.ncdps.gov/news/feed",
      "how": "the usual address",
      "posts": 10,
      "error": ""
@@ -1146,16 +1146,16 @@
     {
      "name": "Durham",
      "site": "https://www.durhamnc.gov/",
-     "feed": "https://www.durhamnc.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
-     "how": "the usual address",
+     "feed": null,
+     "how": "site didn't answer (HTTPError: HTTP Error 403: Forbidden)",
      "posts": 20,
      "error": "https://www.durhamnc.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml: HTTPError: HTTP Error 403: Forbidden"
     },
     {
      "name": "Winston-Salem",
      "site": "https://www.cityofws.org/",
-     "feed": "https://www.cityofws.org/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
-     "how": "the usual address",
+     "feed": null,
+     "how": "site didn't answer (HTTPError: HTTP Error 403: Forbidden)",
      "posts": 4,
      "error": "https://www.cityofws.org/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml: HTTPError: HTTP Error 403: Forbidden"
     },
@@ -1202,8 +1202,8 @@
     {
      "name": "Wake County",
      "site": "https://www.wake.gov/",
-     "feed": "https://www.wake.gov/rss.xml",
-     "how": "the usual address",
+     "feed": null,
+     "how": "no news feed offered",
      "posts": 10,
      "error": ""
     }
