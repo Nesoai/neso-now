@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T18:05:23.019973+00:00",
+ "at": "2026-12-01T19:07:51.760043+00:00",
  "states": {
   "TN": {
    "alerts": 0,
@@ -371,7 +371,7 @@
      "name": "New Britain",
      "site": "https://www.newbritainct.gov/",
      "feed": null,
-     "how": "no news feed offered",
+     "how": "site didn't answer (HTTPError: HTTP Error 403: Forbidden)",
      "posts": 0,
      "error": ""
     },
@@ -387,7 +387,7 @@
      "name": "West Hartford",
      "site": "https://www.westhartfordct.gov/",
      "feed": null,
-     "how": "no news feed offered",
+     "how": "site didn't answer (HTTPError: HTTP Error 403: Forbidden)",
      "posts": 0,
      "error": ""
     }
@@ -700,7 +700,7 @@
    ]
   },
   "LA": {
-   "alerts": 1,
+   "alerts": 2,
    "alerts_error": "",
    "sites": [
     {
@@ -1021,7 +1021,7 @@
      "name": "Jacksonville",
      "site": "https://www.jacksonville.gov/",
      "feed": null,
-     "how": "no news feed offered",
+     "how": "site didn't answer (HTTPError: HTTP Error 503: Service Unavailable)",
      "posts": 0,
      "error": ""
     },
