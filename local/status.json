@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T10:05:38.561463+00:00",
+ "at": "2026-12-01T11:05:39.073949+00:00",
  "states": {
   "TN": {
    "alerts": 4,
@@ -561,7 +561,7 @@
      "feed": "https://conwayarkansas.gov/feed/",
      "how": "listed on the homepage",
      "posts": 10,
-     "error": ""
+     "error": "https://conwayarkansas.gov/feed/: TimeoutError: The read operation timed out"
     },
     {
      "name": "Bentonville",
