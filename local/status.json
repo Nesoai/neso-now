@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02T07:05:30.030212+00:00",
+ "at": "2026-12-02T08:05:41.291578+00:00",
  "states": {
   "TN": {
    "alerts": 0,
@@ -419,7 +419,7 @@
      "feed": "https://www.huntsvilleal.gov/feed/",
      "how": "the usual address",
      "posts": 10,
-     "error": "https://www.huntsvilleal.gov/feed/: HTTPError: HTTP Error 503: Service Unavailable"
+     "error": ""
     },
     {
      "name": "Montgomery",
