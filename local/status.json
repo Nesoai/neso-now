@@ -1,8 +1,8 @@
 {
- "at": "2026-12-03T17:05:23.601447+00:00",
+ "at": "2026-12-03T18:06:37.743630+00:00",
  "states": {
   "TN": {
-   "alerts": 0,
+   "alerts": 1,
    "alerts_error": "",
    "sites": [
     {
@@ -348,7 +348,7 @@
      "site": "https://www.waterburyct.org/",
      "feed": "https://www.waterburyct.org/qcontent/NewsFeed.ashx?ChanID=3033",
      "how": "listed on the homepage",
-     "posts": 2,
+     "posts": 3,
      "error": ""
     },
     {
@@ -700,7 +700,7 @@
    ]
   },
   "LA": {
-   "alerts": 4,
+   "alerts": 5,
    "alerts_error": "",
    "sites": [
     {
