@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T22:05:29.185433+00:00",
+ "at": "2026-12-05T23:08:01.972659+00:00",
  "states": {
   "TN": {
    "alerts": 7,
@@ -496,7 +496,7 @@
    ]
   },
   "AR": {
-   "alerts": 5,
+   "alerts": 9,
    "alerts_error": "",
    "sites": [
     {
@@ -700,7 +700,7 @@
    ]
   },
   "LA": {
-   "alerts": 2,
+   "alerts": 3,
    "alerts_error": "",
    "sites": [
     {
@@ -794,7 +794,7 @@
    ]
   },
   "MO": {
-   "alerts": 3,
+   "alerts": 4,
    "alerts_error": "",
    "sites": [
     {
@@ -896,7 +896,7 @@
    ]
   },
   "TX": {
-   "alerts": 25,
+   "alerts": 18,
    "alerts_error": "",
    "sites": [
     {
@@ -1108,7 +1108,7 @@
    ]
   },
   "NC": {
-   "alerts": 1,
+   "alerts": 2,
    "alerts_error": "",
    "sites": [
     {
