@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T02:05:23.566863+00:00",
+ "at": "2026-12-06T03:05:23.477395+00:00",
  "states": {
   "TN": {
    "alerts": 7,
@@ -177,7 +177,7 @@
      "feed": "https://www.ridgelandms.org/feed/",
      "how": "listed on the homepage",
      "posts": 10,
-     "error": "https://www.ridgelandms.org/feed/: HTTPError: HTTP Error 500: Internal Server Error"
+     "error": ""
     },
     {
      "name": "DeSoto County",
@@ -206,7 +206,7 @@
    ]
   },
   "KY": {
-   "alerts": 5,
+   "alerts": 6,
    "alerts_error": "",
    "sites": [
     {
@@ -700,7 +700,7 @@
    ]
   },
   "LA": {
-   "alerts": 2,
+   "alerts": 6,
    "alerts_error": "",
    "sites": [
     {
@@ -896,7 +896,7 @@
    ]
   },
   "TX": {
-   "alerts": 14,
+   "alerts": 15,
    "alerts_error": "",
    "sites": [
     {
@@ -1108,7 +1108,7 @@
    ]
   },
   "NC": {
-   "alerts": 4,
+   "alerts": 9,
    "alerts_error": "",
    "sites": [
     {
