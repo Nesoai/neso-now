@@ -1,15 +1,15 @@
 {
- "at": "2026-12-06T20:05:23.576999+00:00",
+ "at": "2026-12-06T21:05:30.744258+00:00",
  "states": {
   "TN": {
-   "alerts": 19,
+   "alerts": 18,
    "alerts_error": "",
    "sites": [
     {
      "name": "Tennessee Emergency Management Agency",
      "site": "https://www.tn.gov/tema.html",
      "feed": null,
-     "how": "site didn't answer (HTTPError: HTTP Error 403: Forbidden)",
+     "how": "site didn't answer (URLError: <urlopen error [Errno 104] Connection reset by peer>)",
      "posts": 0,
      "error": ""
     },
@@ -104,7 +104,7 @@
    ]
   },
   "MS": {
-   "alerts": 10,
+   "alerts": 5,
    "alerts_error": "",
    "sites": [
     {
@@ -394,7 +394,7 @@
    ]
   },
   "AL": {
-   "alerts": 26,
+   "alerts": 19,
    "alerts_error": "",
    "sites": [
     {
@@ -598,7 +598,7 @@
    ]
   },
   "GA": {
-   "alerts": 7,
+   "alerts": 8,
    "alerts_error": "",
    "sites": [
     {
@@ -700,7 +700,7 @@
    ]
   },
   "LA": {
-   "alerts": 4,
+   "alerts": 2,
    "alerts_error": "",
    "sites": [
     {
@@ -1108,7 +1108,7 @@
    ]
   },
   "NC": {
-   "alerts": 3,
+   "alerts": 5,
    "alerts_error": "",
    "sites": [
     {
@@ -1205,7 +1205,7 @@
      "feed": "https://www.wake.gov/rss.xml",
      "how": "the usual address",
      "posts": 10,
-     "error": ""
+     "error": "https://www.wake.gov/rss.xml: not readable XML (not well-formed (invalid token): line 1, column 0; after mending: not well-formed (invalid token): line 1, colum"
     }
    ]
   }
