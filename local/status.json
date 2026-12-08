@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T04:05:41.749426+00:00",
+ "at": "2026-12-08T05:05:38.994442+00:00",
  "states": {
   "TN": {
    "alerts": 1,
@@ -1006,7 +1006,7 @@
    ]
   },
   "FL": {
-   "alerts": 8,
+   "alerts": 6,
    "alerts_error": "",
    "sites": [
     {
@@ -1205,7 +1205,7 @@
      "feed": "https://www.wake.gov/rss.xml",
      "how": "the usual address",
      "posts": 10,
-     "error": "https://www.wake.gov/rss.xml: not readable XML (not well-formed (invalid token): line 1, column 0; after mending: not well-formed (invalid token): line 1, colum"
+     "error": ""
     }
    ]
   }
