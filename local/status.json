@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T00:05:50.429316+00:00",
+ "at": "2026-12-09T01:05:49.977826+00:00",
  "states": {
   "TN": {
    "alerts": 1,
@@ -929,7 +929,7 @@
      "feed": "https://www.dallascitynews.net/feed/",
      "how": "found by hand (local_sources.yaml)",
      "posts": 12,
-     "error": "https://www.dallascitynews.net/feed/: TimeoutError: The read operation timed out"
+     "error": ""
     },
     {
      "name": "Austin",
