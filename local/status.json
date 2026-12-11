@@ -1,8 +1,8 @@
 {
- "at": "2026-12-11T16:05:49.593904+00:00",
+ "at": "2026-12-11T17:07:09.270930+00:00",
  "states": {
   "TN": {
-   "alerts": 2,
+   "alerts": 1,
    "alerts_error": "",
    "sites": [
     {
@@ -496,7 +496,7 @@
    ]
   },
   "AR": {
-   "alerts": 0,
+   "alerts": 3,
    "alerts_error": "",
    "sites": [
     {
@@ -794,7 +794,7 @@
    ]
   },
   "MO": {
-   "alerts": 0,
+   "alerts": 1,
    "alerts_error": "",
    "sites": [
     {
@@ -929,7 +929,7 @@
      "feed": "https://www.dallascitynews.net/feed/",
      "how": "found by hand (local_sources.yaml)",
      "posts": 12,
-     "error": ""
+     "error": "https://www.dallascitynews.net/feed/: TimeoutError: The read operation timed out"
     },
     {
      "name": "Austin",
@@ -1108,7 +1108,7 @@
    ]
   },
   "NC": {
-   "alerts": 6,
+   "alerts": 3,
    "alerts_error": "",
    "sites": [
     {
