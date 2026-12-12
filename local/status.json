@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T05:07:26.351016+00:00",
+ "at": "2026-12-12T06:07:33.933744+00:00",
  "states": {
   "TN": {
    "alerts": 0,
@@ -348,7 +348,7 @@
      "site": "https://www.waterburyct.org/",
      "feed": "https://www.waterburyct.org/qcontent/NewsFeed.ashx?ChanID=3033",
      "how": "listed on the homepage",
-     "posts": 3,
+     "posts": 2,
      "error": ""
     },
     {
@@ -896,7 +896,7 @@
    ]
   },
   "TX": {
-   "alerts": 0,
+   "alerts": 3,
    "alerts_error": "",
    "sites": [
     {
@@ -1006,7 +1006,7 @@
    ]
   },
   "FL": {
-   "alerts": 11,
+   "alerts": 10,
    "alerts_error": "",
    "sites": [
     {
