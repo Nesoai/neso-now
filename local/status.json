@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T05:05:24.432088+00:00",
+ "at": "2026-12-13T06:08:02.074606+00:00",
  "states": {
   "TN": {
    "alerts": 1,
@@ -104,7 +104,7 @@
    ]
   },
   "MS": {
-   "alerts": 0,
+   "alerts": 1,
    "alerts_error": "",
    "sites": [
     {
@@ -277,7 +277,7 @@
      "name": "Warren County",
      "site": "https://www.warrencountyky.gov/",
      "feed": null,
-     "how": "no news feed offered",
+     "how": "site didn't answer (TimeoutError: The read operation timed out)",
      "posts": 0,
      "error": ""
     },
@@ -700,7 +700,7 @@
    ]
   },
   "LA": {
-   "alerts": 0,
+   "alerts": 1,
    "alerts_error": "",
    "sites": [
     {
@@ -794,7 +794,7 @@
    ]
   },
   "MO": {
-   "alerts": 2,
+   "alerts": 3,
    "alerts_error": "",
    "sites": [
     {
@@ -843,7 +843,7 @@
      "feed": "https://www.independencemo.gov/rss.xml",
      "how": "the usual address",
      "posts": 4,
-     "error": "https://www.independencemo.gov/rss.xml: not readable XML (not well-formed (invalid token): line 1, column 2; after mending: not well-formed (invalid token): lin"
+     "error": ""
     },
     {
      "name": "Lee's Summit",
@@ -896,7 +896,7 @@
    ]
   },
   "TX": {
-   "alerts": 3,
+   "alerts": 5,
    "alerts_error": "",
    "sites": [
     {
@@ -1006,7 +1006,7 @@
    ]
   },
   "FL": {
-   "alerts": 19,
+   "alerts": 21,
    "alerts_error": "",
    "sites": [
     {
@@ -1108,7 +1108,7 @@
    ]
   },
   "NC": {
-   "alerts": 5,
+   "alerts": 7,
    "alerts_error": "",
    "sites": [
     {
