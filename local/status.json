@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T19:06:12.323346+00:00",
+ "at": "2026-12-14T20:06:44.881820+00:00",
  "states": {
   "TN": {
    "alerts": 0,
@@ -394,7 +394,7 @@
    ]
   },
   "AL": {
-   "alerts": 5,
+   "alerts": 6,
    "alerts_error": "",
    "sites": [
     {
@@ -496,7 +496,7 @@
    ]
   },
   "AR": {
-   "alerts": 6,
+   "alerts": 4,
    "alerts_error": "",
    "sites": [
     {
@@ -701,7 +701,7 @@
   },
   "LA": {
    "alerts": 9,
-   "alerts_error": "",
+   "alerts_error": "https://api.weather.gov/alerts/active?area=LA: TimeoutError: The read operation timed out",
    "sites": [
     {
      "name": "Governor's Office of Homeland Security and Emergency Preparedness",
@@ -794,7 +794,7 @@
    ]
   },
   "MO": {
-   "alerts": 5,
+   "alerts": 2,
    "alerts_error": "",
    "sites": [
     {
@@ -1006,7 +1006,7 @@
    ]
   },
   "FL": {
-   "alerts": 50,
+   "alerts": 52,
    "alerts_error": "",
    "sites": [
     {
@@ -1108,7 +1108,7 @@
    ]
   },
   "NC": {
-   "alerts": 32,
+   "alerts": 28,
    "alerts_error": "",
    "sites": [
     {
