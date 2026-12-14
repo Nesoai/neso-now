@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T02:05:34.049823+00:00",
+ "at": "2026-12-14T03:06:25.789124+00:00",
  "states": {
   "TN": {
    "alerts": 1,
@@ -9,7 +9,7 @@
      "name": "Tennessee Emergency Management Agency",
      "site": "https://www.tn.gov/tema.html",
      "feed": null,
-     "how": "site didn't answer (HTTPError: HTTP Error 403: Forbidden)",
+     "how": "site didn't answer (URLError: <urlopen error [Errno 104] Connection reset by peer>)",
      "posts": 0,
      "error": ""
     },
@@ -700,7 +700,7 @@
    ]
   },
   "LA": {
-   "alerts": 1,
+   "alerts": 2,
    "alerts_error": "",
    "sites": [
     {
@@ -794,7 +794,7 @@
    ]
   },
   "MO": {
-   "alerts": 5,
+   "alerts": 6,
    "alerts_error": "",
    "sites": [
     {
@@ -896,7 +896,7 @@
    ]
   },
   "TX": {
-   "alerts": 11,
+   "alerts": 10,
    "alerts_error": "",
    "sites": [
     {
@@ -1006,7 +1006,7 @@
    ]
   },
   "FL": {
-   "alerts": 26,
+   "alerts": 27,
    "alerts_error": "",
    "sites": [
     {
