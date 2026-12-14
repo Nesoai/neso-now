@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T12:05:56.394087+00:00",
+ "at": "2026-12-14T13:05:48.601493+00:00",
  "states": {
   "TN": {
    "alerts": 1,
@@ -496,7 +496,7 @@
    ]
   },
   "AR": {
-   "alerts": 4,
+   "alerts": 3,
    "alerts_error": "",
    "sites": [
     {
@@ -1006,7 +1006,7 @@
    ]
   },
   "FL": {
-   "alerts": 43,
+   "alerts": 41,
    "alerts_error": "",
    "sites": [
     {
@@ -1108,7 +1108,7 @@
    ]
   },
   "NC": {
-   "alerts": 19,
+   "alerts": 22,
    "alerts_error": "",
    "sites": [
     {
