@@ -1,8 +1,8 @@
 {
- "at": "2026-12-15T01:05:36.187219+00:00",
+ "at": "2026-12-15T02:06:52.409305+00:00",
  "states": {
   "TN": {
-   "alerts": 3,
+   "alerts": 2,
    "alerts_error": "",
    "sites": [
     {
@@ -113,7 +113,7 @@
      "feed": "https://www.msema.org/rss.xml",
      "how": "the usual address",
      "posts": 10,
-     "error": ""
+     "error": "https://www.msema.org/rss.xml: HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
      "name": "Jackson",
@@ -206,7 +206,7 @@
    ]
   },
   "KY": {
-   "alerts": 0,
+   "alerts": 1,
    "alerts_error": "",
    "sites": [
     {
@@ -394,7 +394,7 @@
    ]
   },
   "AL": {
-   "alerts": 6,
+   "alerts": 4,
    "alerts_error": "",
    "sites": [
     {
@@ -598,7 +598,7 @@
    ]
   },
   "GA": {
-   "alerts": 5,
+   "alerts": 6,
    "alerts_error": "",
    "sites": [
     {
@@ -843,7 +843,7 @@
      "feed": "https://www.independencemo.gov/rss.xml",
      "how": "the usual address",
      "posts": 4,
-     "error": "https://www.independencemo.gov/rss.xml: not readable XML (not well-formed (invalid token): line 1, column 2; after mending: not well-formed (invalid token): lin"
+     "error": ""
     },
     {
      "name": "Lee's Summit",
@@ -1006,7 +1006,7 @@
    ]
   },
   "FL": {
-   "alerts": 41,
+   "alerts": 40,
    "alerts_error": "",
    "sites": [
     {
@@ -1108,7 +1108,7 @@
    ]
   },
   "NC": {
-   "alerts": 16,
+   "alerts": 15,
    "alerts_error": "",
    "sites": [
     {
