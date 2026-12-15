@@ -1,8 +1,8 @@
 {
- "at": "2026-12-15T02:06:52.409305+00:00",
+ "at": "2026-12-15T03:05:30.892553+00:00",
  "states": {
   "TN": {
-   "alerts": 2,
+   "alerts": 0,
    "alerts_error": "",
    "sites": [
     {
@@ -113,7 +113,7 @@
      "feed": "https://www.msema.org/rss.xml",
      "how": "the usual address",
      "posts": 10,
-     "error": "https://www.msema.org/rss.xml: HTTPError: HTTP Error 503: Service Unavailable"
+     "error": ""
     },
     {
      "name": "Jackson",
@@ -206,7 +206,7 @@
    ]
   },
   "KY": {
-   "alerts": 1,
+   "alerts": 2,
    "alerts_error": "",
    "sites": [
     {
@@ -598,7 +598,7 @@
    ]
   },
   "GA": {
-   "alerts": 6,
+   "alerts": 5,
    "alerts_error": "",
    "sites": [
     {
@@ -700,7 +700,7 @@
    ]
   },
   "LA": {
-   "alerts": 9,
+   "alerts": 8,
    "alerts_error": "",
    "sites": [
     {
@@ -1006,7 +1006,7 @@
    ]
   },
   "FL": {
-   "alerts": 40,
+   "alerts": 43,
    "alerts_error": "",
    "sites": [
     {
