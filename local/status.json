@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T19:06:21.681491+00:00",
+ "at": "2026-12-15T20:05:38.882897+00:00",
  "states": {
   "TN": {
    "alerts": 1,
@@ -348,7 +348,7 @@
      "site": "https://www.waterburyct.org/",
      "feed": "https://www.waterburyct.org/qcontent/NewsFeed.ashx?ChanID=3033",
      "how": "listed on the homepage",
-     "posts": 2,
+     "posts": 3,
      "error": ""
     },
     {
