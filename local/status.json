@@ -1,9 +1,9 @@
 {
- "at": "2026-12-17T13:06:10.171662+00:00",
+ "at": "2026-12-17T14:06:30.228383+00:00",
  "states": {
   "TN": {
-   "alerts": 1,
-   "alerts_error": "https://api.weather.gov/alerts/active?area=TN: HTTPError: HTTP Error 503: Service Unavailable",
+   "alerts": 2,
+   "alerts_error": "",
    "sites": [
     {
      "name": "Tennessee Emergency Management Agency",
@@ -105,7 +105,7 @@
   },
   "MS": {
    "alerts": 0,
-   "alerts_error": "https://api.weather.gov/alerts/active?area=MS: HTTPError: HTTP Error 503: Service Unavailable",
+   "alerts_error": "",
    "sites": [
     {
      "name": "Mississippi Emergency Management Agency",
@@ -206,7 +206,7 @@
    ]
   },
   "KY": {
-   "alerts": 5,
+   "alerts": 4,
    "alerts_error": "",
    "sites": [
     {
@@ -301,7 +301,7 @@
   },
   "CT": {
    "alerts": 1,
-   "alerts_error": "https://api.weather.gov/alerts/active?area=CT: HTTPError: HTTP Error 503: Service Unavailable",
+   "alerts_error": "",
    "sites": [
     {
      "name": "Connecticut Division of Emergency Management and Homeland Security",
@@ -394,7 +394,7 @@
    ]
   },
   "AL": {
-   "alerts": 1,
+   "alerts": 0,
    "alerts_error": "",
    "sites": [
     {
@@ -497,7 +497,7 @@
   },
   "AR": {
    "alerts": 1,
-   "alerts_error": "https://api.weather.gov/alerts/active?area=AR: HTTPError: HTTP Error 503: Service Unavailable",
+   "alerts_error": "",
    "sites": [
     {
      "name": "Arkansas Department of Public Safety (emergency management and state police news)",
@@ -598,7 +598,7 @@
    ]
   },
   "GA": {
-   "alerts": 8,
+   "alerts": 4,
    "alerts_error": "",
    "sites": [
     {
@@ -1006,7 +1006,7 @@
    ]
   },
   "FL": {
-   "alerts": 23,
+   "alerts": 20,
    "alerts_error": "",
    "sites": [
     {
