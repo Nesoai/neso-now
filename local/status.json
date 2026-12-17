@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T03:06:14.268013+00:00",
+ "at": "2026-12-17T04:06:37.603624+00:00",
  "states": {
   "TN": {
    "alerts": 0,
@@ -840,8 +840,8 @@
     {
      "name": "Independence",
      "site": "https://www.independencemo.gov/",
-     "feed": "https://www.independencemo.gov/rss.xml",
-     "how": "the usual address",
+     "feed": null,
+     "how": "no news feed offered",
      "posts": 4,
      "error": "https://www.independencemo.gov/rss.xml: not readable XML (not well-formed (invalid token): line 1, column 2; after mending: not well-formed (invalid token): lin"
     },
@@ -1108,7 +1108,7 @@
    ]
   },
   "NC": {
-   "alerts": 1,
+   "alerts": 0,
    "alerts_error": "",
    "sites": [
     {
@@ -1205,7 +1205,7 @@
      "feed": "https://www.wake.gov/rss.xml",
      "how": "the usual address",
      "posts": 10,
-     "error": ""
+     "error": "https://www.wake.gov/rss.xml: not readable XML (not well-formed (invalid token): line 1, column 0; after mending: not well-formed (invalid token): line 1, colum"
     }
    ]
   }
