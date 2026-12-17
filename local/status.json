@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T09:05:39.311863+00:00",
+ "at": "2026-12-17T10:07:53.020487+00:00",
  "states": {
   "TN": {
    "alerts": 1,
@@ -881,7 +881,7 @@
      "name": "Jackson County",
      "site": "https://www.jacksongov.org/",
      "feed": null,
-     "how": "site didn't answer (URLError: <urlopen error _ssl.c:984: The handshake operation timed out>)",
+     "how": "no news feed offered",
      "posts": 0,
      "error": ""
     },
