@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T01:06:30.167063+00:00",
+ "at": "2026-12-17T02:05:33.217822+00:00",
  "states": {
   "TN": {
    "alerts": 0,
@@ -1202,10 +1202,10 @@
     {
      "name": "Wake County",
      "site": "https://www.wake.gov/",
-     "feed": null,
-     "how": "no news feed offered",
+     "feed": "https://www.wake.gov/rss.xml",
+     "how": "the usual address",
      "posts": 10,
-     "error": "https://www.wake.gov/rss.xml: not readable XML (not well-formed (invalid token): line 1, column 0; after mending: not well-formed (invalid token): line 1, colum"
+     "error": ""
     }
    ]
   }
