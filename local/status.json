@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T10:05:31.615475+00:00",
+ "at": "2026-12-22T11:06:22.557682+00:00",
  "states": {
   "TN": {
    "alerts": 1,
@@ -647,7 +647,7 @@
      "feed": "https://www.maconbibb.us/feed/",
      "how": "the usual address",
      "posts": 10,
-     "error": "https://www.maconbibb.us/feed/: HTTPError: HTTP Error 503: Service Unavailable"
+     "error": ""
     },
     {
      "name": "Athens-Clarke County",
@@ -896,7 +896,7 @@
    ]
   },
   "TX": {
-   "alerts": 22,
+   "alerts": 23,
    "alerts_error": "",
    "sites": [
     {
