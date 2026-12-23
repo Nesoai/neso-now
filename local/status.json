@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T15:05:40.598616+00:00",
+ "at": "2026-12-23T16:07:21.275637+00:00",
  "states": {
   "TN": {
    "alerts": 6,
@@ -104,7 +104,7 @@
    ]
   },
   "MS": {
-   "alerts": 6,
+   "alerts": 10,
    "alerts_error": "",
    "sites": [
     {
@@ -394,7 +394,7 @@
    ]
   },
   "AL": {
-   "alerts": 16,
+   "alerts": 13,
    "alerts_error": "",
    "sites": [
     {
@@ -598,7 +598,7 @@
    ]
   },
   "GA": {
-   "alerts": 16,
+   "alerts": 24,
    "alerts_error": "",
    "sites": [
     {
@@ -700,7 +700,7 @@
    ]
   },
   "LA": {
-   "alerts": 6,
+   "alerts": 3,
    "alerts_error": "",
    "sites": [
     {
@@ -1006,7 +1006,7 @@
    ]
   },
   "FL": {
-   "alerts": 45,
+   "alerts": 49,
    "alerts_error": "",
    "sites": [
     {
@@ -1108,7 +1108,7 @@
    ]
   },
   "NC": {
-   "alerts": 13,
+   "alerts": 15,
    "alerts_error": "",
    "sites": [
     {
@@ -1205,7 +1205,7 @@
      "feed": "https://www.wake.gov/rss.xml",
      "how": "the usual address",
      "posts": 10,
-     "error": "https://www.wake.gov/rss.xml: not readable XML (not well-formed (invalid token): line 1, column 0; after mending: not well-formed (invalid token): line 1, colum"
+     "error": ""
     }
    ]
   }
