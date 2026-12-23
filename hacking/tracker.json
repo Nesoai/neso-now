@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:00:00-06:00",
+ "updated": "2026-12-23T13:40:00-06:00",
  "numbers": [
   {
    "v": "Nearly 40",
@@ -37,9 +37,9 @@
    "state": "CT",
    "kind": "State",
    "hit": "2026-12-13",
-   "what": "The state shut the system down to stop an attack. Personal and banking details of 66,399 past and present filers were exposed; the state says no unemployment money was stolen. Planned relaunch: Tuesday, December 22.",
+   "what": "Still offline. The planned Tuesday, Dec. 22 relaunch was called off after problems turned up in testing, and no new date is set. Payments for claims filed Dec. 11 to 13 went out starting Dec. 21; other payments wait for the relaunch, and filers will be paid for the days the system was down.",
    "status": "Down",
-   "as_of": "2026-12-20",
+   "as_of": "2026-12-22",
    "source": "Connecticut Department of Labor",
    "url": "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery"
   },
@@ -103,11 +103,11 @@
    "state": "KS",
    "kind": "State",
    "hit": "2026-12-08",
-   "what": "Public access suspended. The state aimed to resume phone claims and payments the week of December 21, if security testing goes well.",
-   "status": "Down",
-   "as_of": "2026-12-18",
-   "source": "Swikblog",
-   "url": "https://swikblog.com/us-unemployment-cyberattacks-payment-delays/"
+   "what": "Payments resumed Dec. 21, and weekly certifications can be filed through a stopgap option. The website is still offline, new claims can't be filed yet (the state hopes to take them by phone from Dec. 23), and there is no date for full restoration.",
+   "status": "Partly back",
+   "as_of": "2026-12-22",
+   "source": "WIBW",
+   "url": "https://www.wibw.com/2026/12/22/kdol-resumes-unemployment-benefit-payments-after-ai-driven-cyberattack/"
   },
   {
    "place": "CSG Forte, payment processor for local governments",
@@ -147,11 +147,11 @@
    "state": "NE",
    "kind": "City or county",
    "hit": "2026-12-13",
-   "what": "The shared technology office serves about 70 agencies. The mayor's hotline, vehicle registration renewals and part of the health department are back. 911 stayed up.",
+   "what": "Officials said Dec. 22 it was a ransomware attack and that data was stolen; the FBI is investigating. Most Sheriff's Office systems are back, and public buildings are open, but city and county services are still limited while restoration continues.",
    "status": "Partly back",
-   "as_of": "2026-12-17",
-   "source": "Nebraska Public Media",
-   "url": "https://nebraskapublicmedia.org/en/news/news-articles/fbi-investigating-cyberattack-on-omaha-douglas-county-it-systems/"
+   "as_of": "2026-12-22",
+   "source": "WOWT, via 10/11 NOW",
+   "url": "https://www.1011now.com/2026/12/22/cyberattack-omaha-douglas-county-was-ransomware-attack-officials-say/"
   },
   {
    "place": "City of Alamogordo",
@@ -224,11 +224,11 @@
    "state": "GA",
    "kind": "State",
    "hit": "2026-12-15",
-   "what": "The state suspended the portal as a precaution.",
-   "status": "Precaution",
-   "as_of": "2026-12-18",
-   "source": "Swikblog",
-   "url": "https://swikblog.com/us-unemployment-cyberattacks-payment-delays/"
+   "what": "The claimant portal, employer portal and work-permit portals came back online late Monday, Dec. 21, after a pause that began Dec. 18 when the state found unauthorized access to some claimants' information. Missed payments are being processed, and affected claimants will be told by mail.",
+   "status": "Back",
+   "as_of": "2026-12-21",
+   "source": "Atlanta Journal-Constitution",
+   "url": "https://www.ajc.com/business/2026/12/georgia-unemployment-portal-back-online/"
   },
   {
    "place": "Asheville water payments",
@@ -394,6 +394,17 @@
    "as_of": "2026-12-07",
    "source": "Keene Sentinel",
    "url": "https://www.keenesentinel.com/news/local/monadnock-community-hospital-server-outage-cyber-incident-ambulance-diversion-peterborough-nh-2026/article_04548e93-2fd0-40b4-b4d7-558d73bab36c.html"
+  },
+  {
+   "place": "Orlando Health hospitals",
+   "state": "FL",
+   "kind": "Hospital or clinic",
+   "hit": "2026-12-21",
+   "what": "The hospital system, which runs Bayfront Hospital in St. Petersburg and six hospitals in central Alabama, said Dec. 21 that a cyber event knocked out several electronic systems and phone lines. It has not said when they will be back.",
+   "status": "Down",
+   "as_of": "2026-12-21",
+   "source": "I-ON Tampa Bay",
+   "url": "https://iontb.com/orlando-health-operator-of-st-petersburgs-bayfront-hospital-reports-cyber-event-disrupting-electronic-systems-and-phone-lines/"
   }
  ]
 }
