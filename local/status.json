@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T13:06:34.961992+00:00",
+ "at": "2026-12-23T14:05:34.259183+00:00",
  "states": {
   "TN": {
    "alerts": 6,
@@ -104,7 +104,7 @@
    ]
   },
   "MS": {
-   "alerts": 5,
+   "alerts": 7,
    "alerts_error": "",
    "sites": [
     {
@@ -394,7 +394,7 @@
    ]
   },
   "AL": {
-   "alerts": 16,
+   "alerts": 19,
    "alerts_error": "",
    "sites": [
     {
@@ -700,7 +700,7 @@
    ]
   },
   "LA": {
-   "alerts": 5,
+   "alerts": 4,
    "alerts_error": "",
    "sites": [
     {
@@ -843,7 +843,7 @@
      "feed": "https://www.independencemo.gov/rss.xml",
      "how": "the usual address",
      "posts": 4,
-     "error": "https://www.independencemo.gov/rss.xml: not readable XML (not well-formed (invalid token): line 1, column 2; after mending: not well-formed (invalid token): lin"
+     "error": ""
     },
     {
      "name": "Lee's Summit",
@@ -1006,7 +1006,7 @@
    ]
   },
   "FL": {
-   "alerts": 40,
+   "alerts": 44,
    "alerts_error": "",
    "sites": [
     {
