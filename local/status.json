@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T08:05:27.652810+00:00",
+ "at": "2026-12-23T09:05:28.269763+00:00",
  "states": {
   "TN": {
    "alerts": 6,
@@ -104,7 +104,7 @@
    ]
   },
   "MS": {
-   "alerts": 9,
+   "alerts": 5,
    "alerts_error": "",
    "sites": [
     {
@@ -394,7 +394,7 @@
    ]
   },
   "AL": {
-   "alerts": 10,
+   "alerts": 11,
    "alerts_error": "",
    "sites": [
     {
@@ -496,7 +496,7 @@
    ]
   },
   "AR": {
-   "alerts": 4,
+   "alerts": 3,
    "alerts_error": "",
    "sites": [
     {
@@ -598,7 +598,7 @@
    ]
   },
   "GA": {
-   "alerts": 8,
+   "alerts": 7,
    "alerts_error": "",
    "sites": [
     {
@@ -700,7 +700,7 @@
    ]
   },
   "LA": {
-   "alerts": 8,
+   "alerts": 7,
    "alerts_error": "",
    "sites": [
     {
@@ -794,7 +794,7 @@
    ]
   },
   "MO": {
-   "alerts": 8,
+   "alerts": 6,
    "alerts_error": "",
    "sites": [
     {
@@ -896,7 +896,7 @@
    ]
   },
   "TX": {
-   "alerts": 26,
+   "alerts": 20,
    "alerts_error": "",
    "sites": [
     {
@@ -1006,7 +1006,7 @@
    ]
   },
   "FL": {
-   "alerts": 24,
+   "alerts": 27,
    "alerts_error": "",
    "sites": [
     {
@@ -1108,7 +1108,7 @@
    ]
   },
   "NC": {
-   "alerts": 12,
+   "alerts": 13,
    "alerts_error": "",
    "sites": [
     {
