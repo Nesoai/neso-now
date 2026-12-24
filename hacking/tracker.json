@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:40:00-06:00",
+ "updated": "2026-12-24T05:44:00-06:00",
  "numbers": [
   {
    "v": "Nearly 40",
@@ -59,22 +59,22 @@
    "state": "MS",
    "kind": "State",
    "hit": "",
-   "what": "Offline.",
+   "what": "Online services are offline after what the state calls a coordinated attack. Claims and weekly certifications can be filed by phone with Unemployment Insurance Support. No date for restoration.",
    "status": "Down",
-   "as_of": "2026-12-19",
-   "source": "Axios",
-   "url": "https://www.axios.com/2026/12/19/cyberattack-jobless-claims-data"
+   "as_of": "2026-12-21",
+   "source": "WAPT",
+   "url": "https://wapt.com/article/online-unemployment-security-services-remain-offline/74761399"
   },
   {
    "place": "Maryland unemployment system (BEACON)",
    "state": "MD",
    "kind": "State",
    "hit": "2026-12-08",
-   "what": "People already approved can file weekly by web form, phone or in person. New applicants still can't file, and no date has been given.",
+   "what": "BEACON is still offline. People already approved can certify weekly through a temporary website. New claims can't be accepted yet, and there is no timeline for the system's return.",
    "status": "Partly back",
-   "as_of": "2026-12-18",
-   "source": "Baltimore Sun, via GovTech",
-   "url": "https://www.govtech.com/security/in-maryland-unemployment-filings-resume-after-cyber-attack"
+   "as_of": "2026-12-22",
+   "source": "Maryland Department of Labor",
+   "url": "https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml"
   },
   {
    "place": "White County Sheriff's Office, Carmi",
@@ -92,22 +92,22 @@
    "state": "KY",
    "kind": "City or county",
    "hit": "2026-12-14",
-   "what": "Some city systems are offline and the police department is affected. Someone claims to have taken city data; the city says that is unverified. Police, fire and E-911 are answering calls. (The start date is reported differently by different outlets.)",
+   "what": "The city took its network offline Dec. 14 and confirmed Dec. 22 that an outside intruder caused the outage. There is no restoration date. Police, fire and E-911 are answering calls. An earlier claim that city data was taken hasn't been confirmed.",
    "status": "Down",
-   "as_of": "2026-12-18",
-   "source": "WKYT",
-   "url": "https://www.wkyt.com/2026/12/18/lexington-mayor-says-public-safety-services-continue-during-city-system-outage/"
+   "as_of": "2026-12-23",
+   "source": "BizLex Daily Brief, Smiley Pete Publishing",
+   "url": "https://smileypete.com/bizlex-daily-brief-%E2%80%94-wed-dec-23-2026/"
   },
   {
    "place": "Kansas unemployment system",
    "state": "KS",
    "kind": "State",
    "hit": "2026-12-08",
-   "what": "Payments resumed Dec. 21, and weekly certifications can be filed through a stopgap option. The website is still offline, new claims can't be filed yet (the state hopes to take them by phone from Dec. 23), and there is no date for full restoration.",
+   "what": "Payments resumed Dec. 21 and phone lines reopened, and people who were filing before the attack can certify weekly online. Filing new claims is still unavailable, with no date for the full system. The state says claimants' personal and banking information going back to 2018 was likely accessed, and it is offering free credit monitoring.",
    "status": "Partly back",
-   "as_of": "2026-12-22",
-   "source": "WIBW",
-   "url": "https://www.wibw.com/2026/12/22/kdol-resumes-unemployment-benefit-payments-after-ai-driven-cyberattack/"
+   "as_of": "2026-12-23",
+   "source": "Kansas Reflector",
+   "url": "https://kansasreflector.com/2026/12/23/some-kansans-go-without-unemployment-payments-ahead-of-holidays-as-state-recovers-from-data-breach/"
   },
   {
    "place": "CSG Forte, payment processor for local governments",
@@ -147,11 +147,11 @@
    "state": "NE",
    "kind": "City or county",
    "hit": "2026-12-13",
-   "what": "Officials said Dec. 22 it was a ransomware attack and that data was stolen; the FBI is investigating. Most Sheriff's Office systems are back, and public buildings are open, but city and county services are still limited while restoration continues.",
+   "what": "Officials said Dec. 22 it was a ransomware attack and that data was stolen; the FBI is involved. A ransomware group has claimed the attack and threatened to release data. Public buildings are open and many government websites are back, but services are still limited while systems are restored in stages. 911 is working.",
    "status": "Partly back",
-   "as_of": "2026-12-22",
-   "source": "WOWT, via 10/11 NOW",
-   "url": "https://www.1011now.com/2026/12/22/cyberattack-omaha-douglas-county-was-ransomware-attack-officials-say/"
+   "as_of": "2026-12-23",
+   "source": "The Record",
+   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
   },
   {
    "place": "City of Alamogordo",
@@ -400,11 +400,55 @@
    "state": "FL",
    "kind": "Hospital or clinic",
    "hit": "2026-12-21",
-   "what": "The hospital system, which runs Bayfront Hospital in St. Petersburg and six hospitals in central Alabama, said Dec. 21 that a cyber event knocked out several electronic systems and phone lines. It has not said when they will be back.",
+   "what": "The hospital system, which runs Bayfront Hospital in St. Petersburg and six hospitals in central Alabama, said Dec. 21 that a cyber event knocked out several electronic systems and phone lines. A day later the patient portal was still down and staff were charting by hand. Care continues with delays; patients should keep appointments unless contacted. The cause and a restoration date haven't been given.",
+   "status": "Down",
+   "as_of": "2026-12-22",
+   "source": "WKMG News 6",
+   "url": "https://www.clickorlando.com/news/local/2026/12/22/orlando-health-cyber-event-disrupts-phones-electronic-systems-cause-remains-unknown/"
+  },
+  {
+   "place": "Wyoming state web servers",
+   "state": "WY",
+   "kind": "State",
+   "hit": "2026-12-20",
+   "what": "The state found unauthorized activity on a group of state web servers on Dec. 20 and took them offline. The governor's website, several Secretary of State online services and some Department of Environmental Quality applications are unavailable or limited. The state says there is no indication personal information was taken; the investigation continues.",
    "status": "Down",
    "as_of": "2026-12-21",
-   "source": "I-ON Tampa Bay",
-   "url": "https://iontb.com/orlando-health-operator-of-st-petersburgs-bayfront-hospital-reports-cyber-event-disrupting-electronic-systems-and-phone-lines/"
+   "source": "WyoFile",
+   "url": "https://wyofile.com/wyoming-takes-state-websites-offline-amid-additional-cyberattack/"
+  },
+  {
+   "place": "Village of Ridgewood",
+   "state": "NJ",
+   "kind": "City or county",
+   "hit": "2026-12-20",
+   "what": "The village shut down its municipal network after a Dec. 20 cyber incident, cutting staff access to email, files and networked computers. Village Hall is open, and police, fire and dispatch are working. No timetable for restoring the network.",
+   "status": "Down",
+   "as_of": "2026-12-23",
+   "source": "DysruptionHub",
+   "url": "https://dysruptionhub.com/ridgewood-new-jersey-municipal-network-cyber-incident/"
+  },
+  {
+   "place": "Town of Plainville and Plainville schools",
+   "state": "CT",
+   "kind": "City or county",
+   "hit": "",
+   "what": "The shared town and school computer networks are offline after suspicious activity found last week. Phones, including 911, work, and the town website is up with some services limited. The town says there is no sign of a consequential data breach.",
+   "status": "Down",
+   "as_of": "2026-12-22",
+   "source": "WFSB",
+   "url": "https://www.wfsb.com/2026/12/22/cybersecurity-issue-impacts-town-plainville-public-schools-network/"
+  },
+  {
+   "place": "Cromwell Public Schools",
+   "state": "CT",
+   "kind": "School",
+   "hit": "",
+   "what": "Affected systems were taken offline and network access restricted after a cybersecurity incident. Emergency systems are online and the school day is running normally, though reaching school offices may be harder.",
+   "status": "Under review",
+   "as_of": "2026-12-22",
+   "source": "WTNH, via AOL",
+   "url": "https://www.aol.com/articles/cybersecurity-incident-affecting-parts-cromwell-100324000.html"
   }
  ]
 }
