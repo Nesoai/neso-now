@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:44:00-06:00",
+ "updated": "2026-12-25T06:20:00-06:00",
  "numbers": [
   {
    "v": "Nearly 40",
@@ -37,9 +37,9 @@
    "state": "CT",
    "kind": "State",
    "hit": "2026-12-13",
-   "what": "Still offline. The planned Tuesday, Dec. 22 relaunch was called off after problems turned up in testing, and no new date is set. Payments for claims filed Dec. 11 to 13 went out starting Dec. 21; other payments wait for the relaunch, and filers will be paid for the days the system was down.",
+   "what": "Still offline for new claims and online weekly certifications, and no new launch date is set. Some filers can now certify by phone, and the next payments reach bank accounts Monday, Dec. 28. Employers can't reach their accounts. About 66,000 filers' information was exposed; credit monitoring is offered.",
    "status": "Down",
-   "as_of": "2026-12-22",
+   "as_of": "2026-12-24",
    "source": "Connecticut Department of Labor",
    "url": "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery"
   },
@@ -389,22 +389,22 @@
    "state": "NH",
    "kind": "Hospital or clinic",
    "hit": "2026-11",
-   "what": "Ambulances diverted since early November; lab, radiology and scheduling limited. On December 7 the hospital gave no end date.",
-   "status": "Down",
-   "as_of": "2026-12-07",
-   "source": "Keene Sentinel",
-   "url": "https://www.keenesentinel.com/news/local/monadnock-community-hospital-server-outage-cyber-incident-ambulance-diversion-peterborough-nh-2026/article_04548e93-2fd0-40b4-b4d7-558d73bab36c.html"
+   "what": "Ambulance diversion ended after 40 days: the emergency department takes all patients again and the birthing suite is back to normal. Major surgeries resumed and the outpatient lab reopened for walk-ins Dec. 21. Outpatient radiology is still limited.",
+   "status": "Partly back",
+   "as_of": "2026-12-21",
+   "source": "Becker's Hospital Review",
+   "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/new-hampshire-hospital-ends-ambulance-diversion-40-days-into-cyber-outage/"
   },
   {
    "place": "Orlando Health hospitals",
    "state": "FL",
    "kind": "Hospital or clinic",
    "hit": "2026-12-21",
-   "what": "The hospital system, which runs Bayfront Hospital in St. Petersburg and six hospitals in central Alabama, said Dec. 21 that a cyber event knocked out several electronic systems and phone lines. A day later the patient portal was still down and staff were charting by hand. Care continues with delays; patients should keep appointments unless contacted. The cause and a restoration date haven't been given.",
+   "what": "The hospital system, which runs Bayfront Hospital in St. Petersburg and six hospitals in central Alabama, said Dec. 21 that a cyber event knocked out several electronic systems and phone lines. On Dec. 23, the outage's third day, the patient portal was still down and some patients were turned away from appointments; some visits were moved to January and some surgeries postponed. The cause and a restoration date haven't been given.",
    "status": "Down",
-   "as_of": "2026-12-22",
-   "source": "WKMG News 6",
-   "url": "https://www.clickorlando.com/news/local/2026/12/22/orlando-health-cyber-event-disrupts-phones-electronic-systems-cause-remains-unknown/"
+   "as_of": "2026-12-23",
+   "source": "WDBO",
+   "url": "https://www.wdbo.com/news/local/orlando-health-patients-turned-away-appointments-cyber-event-enters-third-day/APNVFDWGJZC4NAA2ZNBOSUON4Y/"
   },
   {
    "place": "Wyoming state web servers",
@@ -449,6 +449,28 @@
    "as_of": "2026-12-22",
    "source": "WTNH, via AOL",
    "url": "https://www.aol.com/articles/cybersecurity-incident-affecting-parts-cromwell-100324000.html"
+  },
+  {
+   "place": "Erie County government",
+   "state": "NY",
+   "kind": "City or county",
+   "hit": "2026-12-19",
+   "what": "An attacker got into about 20 county servers early Saturday, Dec. 19, starting with a Clerk's Office server. The county stopped it, restored from backups and had all systems back online Monday, Dec. 21; employees got new passwords. The county says it was not ransomed. What information was reached is still under investigation.",
+   "status": "Back",
+   "as_of": "2026-12-22",
+   "source": "Spectrum News",
+   "url": "https://spectrumlocalnews.com/nys/buffalo/technology/2026/12/21/it-staff--cybersecurity-specialists-stop-cyberattack-on-erie-county-network"
+  },
+  {
+   "place": "Highlands School District, Natrona Heights",
+   "state": "PA",
+   "kind": "School",
+   "hit": "",
+   "what": "A cyberattack kept students out of class for a week. The district expected students back Wednesday, Dec. 17, while IT staff restore systems. The FBI is aware; whether personal information was taken is not yet known.",
+   "status": "Partly back",
+   "as_of": "2026-12-15",
+   "source": "CBS Pittsburgh",
+   "url": "https://www.cbsnews.com/pittsburgh/news/highlands-school-district-cyberattack-fbi-investigation/"
   }
  ]
 }
