@@ -1,8 +1,8 @@
 {
- "at": "2026-12-27T14:05:39.775083+00:00",
+ "at": "2026-12-27T15:06:18.214461+00:00",
  "states": {
   "TN": {
-   "alerts": 6,
+   "alerts": 5,
    "alerts_error": "",
    "sites": [
     {
@@ -394,7 +394,7 @@
    ]
   },
   "AL": {
-   "alerts": 3,
+   "alerts": 1,
    "alerts_error": "",
    "sites": [
     {
@@ -598,7 +598,7 @@
    ]
   },
   "GA": {
-   "alerts": 19,
+   "alerts": 18,
    "alerts_error": "",
    "sites": [
     {
@@ -1006,7 +1006,7 @@
    ]
   },
   "FL": {
-   "alerts": 25,
+   "alerts": 23,
    "alerts_error": "",
    "sites": [
     {
