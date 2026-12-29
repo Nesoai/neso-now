@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T05:55:00-06:00",
+  "updated": "2026-12-29T06:15:00-06:00",
   "numbers": [
     {
       "v": "Nearly 40",
@@ -37,33 +37,33 @@
       "state": "CT",
       "kind": "State",
       "hit": "2026-12-13",
-      "what": "Still offline for new claims and online weekly certifications, and no new launch date is set. Some filers can now certify by phone, and the next payments reach bank accounts Monday, Dec. 28. Employers can't reach their accounts. About 66,000 filers' information was exposed; credit monitoring is offered.",
+      "what": "The online ReEmployCT system is still down, and the Labor Department has not said when it will be back. Claimants can file by phone only, for weekly certifications and reopening paused claims, and about $760,000 in payments was expected to reach accounts Dec. 28.",
       "status": "Down",
-      "as_of": "2026-12-24",
-      "source": "Connecticut Department of Labor",
-      "url": "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery"
+      "as_of": "2026-12-28",
+      "source": "WFSB",
+      "url": "https://www.wfsb.com/2026/12/28/more-ct-unemployment-payments-expected-system-remains-offline/"
     },
     {
       "place": "Maine unemployment system (ReEmployME)",
       "state": "ME",
       "kind": "State",
       "hit": "2026-12-14",
-      "what": "The portal is offline. Benefit payments resumed December 19.",
+      "what": "The online system has been offline since Dec. 14 and will return when the Labor Department is confident it is secure. Weekly claims, including missed weeks, can be filed by phone, and payments went out Dec. 24.",
       "status": "Partly back",
-      "as_of": "2026-12-20",
-      "source": "DysruptionHub registry",
-      "url": "https://dysruptionhub.com/incidents/"
+      "as_of": "2026-12-28",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/12/28/politics/state-politics/maine-restarts-unemployment-payments-after-cyberattack/"
     },
     {
       "place": "Mississippi unemployment system",
       "state": "MS",
       "kind": "State",
       "hit": "",
-      "what": "Online services are offline after what the state calls a coordinated attack. Claims and weekly certifications can be filed by phone with Unemployment Insurance Support. No date for restoration.",
+      "what": "Online services, including ReEmployMS and MSWorks, are still unavailable, and the state has no timeline for their return. Claims and weekly certifications can be filed by phone with the Unemployment Insurance Support Line or at a WIN Job Center.",
       "status": "Down",
-      "as_of": "2026-12-21",
-      "source": "WAPT",
-      "url": "https://wapt.com/article/online-unemployment-security-services-remain-offline/74761399"
+      "as_of": "2026-12-25",
+      "source": "The Gazebo Gazette, citing MDES",
+      "url": "https://thegazebogazette.com/2026/12/mdes-provides-update-for-claimants-to-file-a-new-claim/"
     },
     {
       "place": "Maryland unemployment system (BEACON)",
@@ -103,11 +103,11 @@
       "state": "KS",
       "kind": "State",
       "hit": "2026-12-08",
-      "what": "Payments resumed Dec. 21 and phone lines reopened, and people who were filing before the attack can certify weekly online. Filing new claims is still unavailable, with no date for the full system. The state says claimants' personal and banking information going back to 2018 was likely accessed, and it is offering free credit monitoring.",
+      "what": "Payments resumed Dec. 21, and people already filing can certify weekly online. Since Dec. 28, new claims can be filed by phone with the UI Contact Center. Full public access to the unemployment website is still unavailable, with no date for its return.",
       "status": "Partly back",
-      "as_of": "2026-12-23",
-      "source": "Kansas Reflector",
-      "url": "https://kansasreflector.com/2026/12/23/some-kansans-go-without-unemployment-payments-ahead-of-holidays-as-state-recovers-from-data-breach/"
+      "as_of": "2026-12-28",
+      "source": "WIBW",
+      "url": "https://www.wibw.com/2026/12/28/kansas-unemployment-services-return-stages-after-cyberattack/"
     },
     {
       "place": "CSG Forte, payment processor for local governments",
@@ -400,22 +400,22 @@
       "state": "FL",
       "kind": "Hospital or clinic",
       "hit": "2026-12-21",
-      "what": "A cyber event that began Dec. 21 caused system-wide computer and phone outages, and staff moved to backup procedures. By Dec. 24 patients could get into MyChart in a limited way, but scheduling, bill pay and refill requests were still unavailable. On Dec. 26 the system said the incident was contained and it was starting restoration planning with its software vendors, including Epic; no date was given for a full return.",
+      "what": "A cyber event that began Dec. 21 caused system-wide computer and phone outages. On Dec. 26 the health system said it believes the incident is contained, and by Dec. 27 it was working with Epic to reload hospital patient lists into its electronic health record. Full restoration waits on an outside consultant's sign-off; no date is set.",
       "status": "Partly back",
-      "as_of": "2026-12-26",
-      "source": "Trussville Tribune",
-      "url": "https://www.trussvilletribune.com/2026/12/26/orlando-health-says-cyberattack-is-contained-prepares-for-system-restoration/"
+      "as_of": "2026-12-28",
+      "source": "Becker's Hospital Review",
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-health-restoring-epic-after-ai-enabled-cyberattack/"
     },
     {
       "place": "Wyoming state web servers",
       "state": "WY",
       "kind": "State",
       "hit": "2026-12-20",
-      "what": "The state found unauthorized activity on a group of state web servers on Dec. 20 and took them offline. The governor's website, several Secretary of State online services and some Department of Environmental Quality applications are unavailable or limited. The state says there is no indication personal information was taken; the investigation continues.",
+      "what": "The governor declared a state of emergency Dec. 28 after attacks on Dec. 8, 9, 20 and 25, and said some personal information was stolen; people affected will be told directly. Several state sites, including the Secretary of State's Office, are still down. Payroll and retirement are working, and the National Guard and CISA are helping.",
       "status": "Down",
-      "as_of": "2026-12-21",
-      "source": "WyoFile",
-      "url": "https://wyofile.com/wyoming-takes-state-websites-offline-amid-additional-cyberattack/"
+      "as_of": "2026-12-28",
+      "source": "Cowboy State Daily",
+      "url": "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/"
     },
     {
       "place": "Village of Ridgewood",
@@ -509,12 +509,12 @@
       "place": "City of Vandalia",
       "state": "OH",
       "kind": "City or county",
-      "hit": "2026-12-27",
-      "what": "The city disconnected affected computer systems and limited internet access after a cybersecurity event on Sunday, Dec. 27. 911 is working and police and fire are answering calls, but some city services may be slower or unavailable while systems are checked. It is not yet known whether personal information was involved.",
+      "hit": "2026-12-25",
+      "what": "The city disconnected part of its network after a cybersecurity event that began on Christmas. It is bringing back systems that were not affected, and officials don't yet know whether residents' information was taken. 911 is working.",
       "status": "Down",
-      "as_of": "2026-12-27",
-      "source": "WHIO",
-      "url": "https://www.whio.com/news/local/city-vandalia-hit-by-cybersecurity-event/OGF4LKWYCVAARHOWDQVCHDB3UM/"
+      "as_of": "2026-12-28",
+      "source": "WHIO, via Yahoo",
+      "url": "https://www.yahoo.com/news/articles/leaders-explain-next-steps-cybersecurity-235421028.html"
     },
     {
       "place": "Baptist Health Calhoun Hospital, Anniston",
@@ -526,6 +526,17 @@
       "as_of": "2026-12-27",
       "source": "WEIS Radio",
       "url": "https://weisradio.com/2026/12/27/orlando-health-cyberattack-anniston-hospital/"
+    },
+    {
+      "place": "Rhode Island Judiciary (state courts)",
+      "state": "RI",
+      "kind": "State",
+      "hit": "2026-12-27",
+      "what": "A cyber incident on Sunday, Dec. 27 took down the website, public access portal, e-filing and email for all state courts. People are asked to call clerk's offices. State Police are investigating, and it isn't yet known whether any information was taken.",
+      "status": "Down",
+      "as_of": "2026-12-28",
+      "source": "Rhode Island Current",
+      "url": "https://rhodeislandcurrent.com/2026/12/28/ri-courts-website-emails-down-due-to-cyberattack/"
     }
   ]
 }
