@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T09:05:28.465048+00:00",
+ "at": "2026-12-30T10:06:31.048295+00:00",
  "states": {
   "TN": {
    "alerts": 1,
@@ -206,7 +206,7 @@
    ]
   },
   "KY": {
-   "alerts": 3,
+   "alerts": 4,
    "alerts_error": "",
    "sites": [
     {
@@ -1087,7 +1087,7 @@
      "feed": "https://www.miamidade.gov/global/rss-news.page",
      "how": "found by hand (local_sources.yaml)",
      "posts": 20,
-     "error": ""
+     "error": "https://www.miamidade.gov/global/rss-news.page: TimeoutError: The read operation timed out"
     },
     {
      "name": "Hillsborough County",
