@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T00:05:50.305196+00:00",
+ "at": "2026-12-31T01:05:55.517734+00:00",
  "states": {
   "TN": {
    "alerts": 0,
@@ -843,7 +843,7 @@
      "feed": "https://www.independencemo.gov/rss.xml",
      "how": "the usual address",
      "posts": 4,
-     "error": "https://www.independencemo.gov/rss.xml: not readable XML (not well-formed (invalid token): line 1, column 2; after mending: not well-formed (invalid token): lin"
+     "error": ""
     },
     {
      "name": "Lee's Summit",
