@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T05:05:34.564273+00:00",
+ "at": "2027-01-01T06:06:11.614468+00:00",
  "states": {
   "TN": {
    "alerts": 0,
@@ -348,7 +348,7 @@
      "site": "https://www.waterburyct.org/",
      "feed": "https://www.waterburyct.org/qcontent/NewsFeed.ashx?ChanID=3033",
      "how": "listed on the homepage",
-     "posts": 6,
+     "posts": 4,
      "error": ""
     },
     {
@@ -896,7 +896,7 @@
    ]
   },
   "TX": {
-   "alerts": 2,
+   "alerts": 3,
    "alerts_error": "",
    "sites": [
     {
